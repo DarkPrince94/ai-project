@@ -145,3 +145,8 @@ The latest logo discussion in the current project conversation established:
 - The final question left open is whether the dragon should be a recognisable silhouette or a more abstract form subtly embedded in the symbol.
 
 This update is based on the current conversation and recovered project context; it does not claim every historical project transcript has been read verbatim.
+
+
+### Follow-up logo clarification — 21 December 2026
+
+The user refined the initial standalone-symbol exploration with a more specific concept: a dragon should form/flow through the **be.eaze.ness** wordmark horizontally, its tail towards the initial **b** and its head towards the final **s**. The user explicitly chose a horizontal flow. This is the current user-proposed exploration direction, not approval of a finished logo. The remaining construction question is whether one continuous dragon form shapes the lettering or whether the individual letterforms are sculpted into dragon-like shapes. The instruction not to generate before discussion and explicit request remains in force.
