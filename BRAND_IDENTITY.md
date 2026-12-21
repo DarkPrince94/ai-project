@@ -138,3 +138,8 @@ The user chose a **majestic and powerful** overall character for the dragon. The
 ### Dragon expression — 21 December 2026
 
 The user chose a **calm but commanding** expression. The dragon should communicate quiet authority, composure, and confidence; it must feel powerful without appearing angry, aggressive, or threatening. This refines the majestic-and-powerful character direction for exploration only, not final artwork approval. No generation until explicitly requested.
+
+
+### Logo generator workflow — 21 December 2026
+
+The assistant supplied a reusable design brief for the current dragon-formed wordmark and recommended exploring Wixel (Wix Logo Maker), Adobe Express, Recraft, Canva, and LOGO.com. This is a tool shortlist, not a user-approved final tool choice or logo design. Suggested workflow: explore concepts in Wixel and Adobe Express, use vector-oriented tools for refinement, then manually correct typography and integration. Check each service's current export and commercial-use terms before adopting output. No generation has been authorised; the user must explicitly request it.
