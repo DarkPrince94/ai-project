@@ -178,3 +178,10 @@ The user chose **“Majestic and powerful”** for the dragon's overall characte
 ### Dragon expression clarification — 21 December 2026
 
 The user chose **“Calm but commanding”** for the dragon's expression. The intended impression is composed, confident, and quietly authoritative: powerful without appearing angry, aggressive, or threatening. This is a concept direction only, not approval of final artwork; the instruction to discuss first and wait for an explicit generation request remains active.
+
+
+### Further logo decisions and generator discussion — 21 December 2026
+
+The latest user decisions supersede earlier open questions recorded above: the wordmark is formed by one continuous horizontal dragon; tail towards the initial **b**, recognisable profile head towards the final **s**; horns balanced (neither too prominent nor too subtle); character majestic and powerful; expression calm but commanding. The exact head anatomy, horn shape/placement, letterform construction, and final artwork remain unresolved. No image generation has been authorised.
+
+The assistant then supplied a reusable logo-generation brief and recommended Wixel/Wix Logo Maker, Adobe Express, Recraft, Canva, and LOGO.com. Wixel and Adobe Express were suggested as the first pair to try. These are assistant recommendations, not user selections or verified endorsements of permanent free commercial use; current export and licensing terms must be checked. The next practical step is to test the prompt in Wixel and Adobe Express if the user chooses to proceed.
