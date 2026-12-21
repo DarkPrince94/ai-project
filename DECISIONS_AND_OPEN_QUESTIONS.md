@@ -107,3 +107,8 @@ The last assistant question asked whether owners should schedule recurring repor
 
 **Logo guardrails:** Do not generate logo assets, mockups, or images until the user explicitly requests generation after discussing the concept. A recognisable silhouette versus a more abstract/hidden dragon remains the immediate open question. Keep the premium global-technology direction; avoid default gaming/esports or cryptocurrency styling.
 
+
+
+| D-039 | Dragon-formed wordmark | **User-proposed / active exploration, not final approval.** Evolve the initial standalone-symbol exploration into a dragon flowing horizontally through the wordmark **be.eaze.ness**; tail towards the initial **b**, head towards the final **s**. Preserve the earlier standalone-symbol choice as history, but use this newer wordmark concept as the current exploration direction. |
+
+**Open construction question:** Should the dragon be one continuous form flowing through and shaping the letters, or should the letterforms themselves be sculpted into dragon-like shapes? The user has confirmed horizontal flow. Readability, premium restraint, and a coherent tail-to-head dragon are essential. No generation until explicitly requested.
