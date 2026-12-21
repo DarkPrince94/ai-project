@@ -44,6 +44,17 @@ A warm beige/off-white was also suggested as a possible supporting neutral. No s
 
 **Current status:** Palette unresolved. No exact colour values, roles, contrast rules, or final colour intensity have been approved. Do not use these examples as final brand tokens.
 
+### Additional palette comparison — 21 December 2026
+
+The user asked to retain two complete combinations for later comparison:
+
+| Candidate | Deep foundation | Supporting metallic | Light / dark neutral | Status |
+|---|---|---|---|---|
+| Deep Green Luxury | **#123524** — deep green (user's remembered Phthalo Green direction) | **#C6B58B** — champagne | **#F1EEE5** — warm ivory | Exploratory; retained |
+| Deep Blue Luxury | **#0B1740** — almost-black royal blue | **#C5AD80** — muted champagne | **#000000** — absolute black | Exploratory; retained |
+
+The user explicitly chose to keep both candidates open and finalize later. This is approval to retain them as options, **not approval of either palette as the brand identity**. Do not assign final colour roles or use either as locked brand tokens. Compare both in the same actual product interface before making a final recommendation or asking for selection.
+
 ## 4. Not yet decided
 
 - Final primary, secondary, accent, and neutral colours.
@@ -70,3 +81,4 @@ A warm beige/off-white was also suggested as a possible supporting neutral. No s
 | 21 Dec 2026 | Premium global-tech positioning established. | Approved |
 | 21 Dec 2026 | Apple selected as reference; understated elegance combined with bold, high-impact presentation. | Approved |
 | 21 Dec 2026 | Dark royal blue with fire orange explored; earlier beige/brushed-copper direction retained as exploration only. | Proposed / unresolved |
+| 21 Dec 2026 | Deep Green Luxury (#123524 / #C6B58B / #F1EEE5) and Deep Blue Luxury (#0B1740 / #C5AD80 / #000000) retained as two candidates for later comparison. | Exploratory options retained; neither approved |
