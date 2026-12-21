@@ -120,3 +120,6 @@ The last assistant question asked whether owners should schedule recurring repor
 **D-041 | Recognisable dragon head** — **User-selected direction for exploration:** the dragon should have a clearly recognisable head rather than a subtle/streamlined abstract ending. A defined snout and restrained recognisable features (potentially subtle horns) are appropriate. Integrate it near the final **s** while preserving wordmark readability and premium restraint. This is not final logo approval and does not authorise generation.
 
 **Remaining logo questions:** exact head anatomy/detail, how the head transitions into the final **s**, and the overall lettering/dragon balance.
+
+
+**D-042 | Dragon head in profile** — **User-selected direction for exploration:** show the recognisable dragon head in profile, facing along the horizontal flow towards the final **s**. It should feel continuous with the dragon body passing through the wordmark, not like a separate emblem. This is not final logo approval and does not authorise generation.
