@@ -132,3 +132,8 @@ The last assistant question asked whether owners should schedule recurring repor
 
 
 | D-045 | Dragon expression | **User-selected direction for exploration; not final artwork.** The dragon's expression should be calm but commanding: composed, confident, and quietly authoritative, powerful without appearing angry, aggressive, or threatening. |
+
+
+### Logo generator shortlist — 21 December 2026
+
+The assistant provided a reusable prompt and a shortlist for exploration: Wixel/Wix Logo Maker, Adobe Express, Recraft, Canva, and LOGO.com. These are recommendations only; the user has not selected a generator or approved any generated logo. The suggested first exploration pair is Wixel and Adobe Express, followed by vector refinement and manual typography cleanup. Verify current plan limits, export formats, and commercial rights before using output. The existing no-generation-without-explicit-request rule remains active.
