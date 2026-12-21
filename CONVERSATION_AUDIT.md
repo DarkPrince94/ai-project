@@ -163,3 +163,8 @@ The user answered **“Recognisable”** when asked whether the dragon should ha
 ### Dragon head orientation clarification — 21 December 2026
 
 The user selected **profile** when asked whether the recognisable dragon head should face forward or in profile. The head faces along the wordmark's horizontal direction towards the final **s**, as part of the same continuous dragon form. This is an exploration decision only; no final artwork has been approved and the instruction not to generate without an explicit request remains active.
+
+
+### Dragon horn treatment — 21 December 2026
+
+The user specified that the dragon's horns should be neither too prominent nor too subtle. Record this as a balanced, recognisable-but-restrained treatment for the profile head. Exact shape and placement were not specified. This remains a concept exploration decision, not approval of final artwork; no generation without an explicit request.
