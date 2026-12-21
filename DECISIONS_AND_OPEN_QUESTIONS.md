@@ -115,3 +115,8 @@ The last assistant question asked whether owners should schedule recurring repor
 
 
 **D-040 | Continuous dragon construction** — **User-approved for exploration:** use one continuous dragon form flowing through the wordmark, not separate dragon-like letterforms. It travels horizontally from tail near the initial **b** to head near the final **s**. Letter readability remains essential. This is a concept decision, not final logo approval; no generation until explicitly requested.
+
+
+**D-041 | Recognisable dragon head** — **User-selected direction for exploration:** the dragon should have a clearly recognisable head rather than a subtle/streamlined abstract ending. A defined snout and restrained recognisable features (potentially subtle horns) are appropriate. Integrate it near the final **s** while preserving wordmark readability and premium restraint. This is not final logo approval and does not authorise generation.
+
+**Remaining logo questions:** exact head anatomy/detail, how the head transitions into the final **s**, and the overall lettering/dragon balance.
