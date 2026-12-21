@@ -126,3 +126,6 @@ The last assistant question asked whether owners should schedule recurring repor
 
 
 **D-043 | Balanced dragon horns** — **User-selected direction for exploration:** horns should be neither too prominent nor too subtle. They should be recognisable but restrained, proportionate to the profile head, and not dominate the wordmark. Exact shape and placement remain open. This is not final logo approval and does not authorise generation.
+
+
+| D-044 | Dragon character | **User-selected direction for exploration; not final artwork.** The dragon should feel majestic and powerful: commanding, distinguished, and authoritative, while remaining refined rather than aggressive or fantasy-like. Maintain premium global-technology restraint. Exact visual execution remains open; no generation until explicitly requested. |
