@@ -168,3 +168,8 @@ The user selected **profile** when asked whether the recognisable dragon head sh
 ### Dragon horn treatment — 21 December 2026
 
 The user specified that the dragon's horns should be neither too prominent nor too subtle. Record this as a balanced, recognisable-but-restrained treatment for the profile head. Exact shape and placement were not specified. This remains a concept exploration decision, not approval of final artwork; no generation without an explicit request.
+
+
+### Dragon character clarification — 21 December 2026
+
+The user chose **“Majestic and powerful”** for the dragon's overall character. Record the intended feel as commanding, distinguished, and authoritative, while still refined rather than aggressive or fantasy-like. This is a direction for the current dragon-formed wordmark exploration, not approval of final artwork. The explicit instruction to discuss first and wait for a generation request remains active.
