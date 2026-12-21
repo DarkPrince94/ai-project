@@ -763,7 +763,9 @@ file. - `D`: deleted file.
 Git's short status has two columns, so interpret the actual position of
 a letter rather than guessing.
 
-## 10. Current verified state and next action
+## 10. Historical verified state snapshot (25 November 2026; superseded)
+
+> This table records the state at the time of the original November log. It is not the current repository or product status. See Section 13 for the 21 December 2026 update.
 
   -----------------------------------------------------------------------
   Item                                Current state
@@ -884,7 +886,9 @@ procedure.
 
 ------------------------------------------------------------------------
 
-## 12. Future work --- not completed
+## 12. Historical future-work list from 25 November 2026 (superseded)
+
+> The following list is preserved as historical context. Repository creation/connection was later completed; consult Section 13 and the current project documents before acting on any item.
 
 1.  Verify `.gitattributes` with `git status --short`.
 2.  Decide when to create `.nvmrc` or `.node-version` and test automatic
