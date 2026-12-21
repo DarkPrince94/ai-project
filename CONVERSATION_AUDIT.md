@@ -150,3 +150,6 @@ This update is based on the current conversation and recovered project context; 
 ### Follow-up logo clarification — 21 December 2026
 
 The user refined the initial standalone-symbol exploration with a more specific concept: a dragon should form/flow through the **be.eaze.ness** wordmark horizontally, its tail towards the initial **b** and its head towards the final **s**. The user explicitly chose a horizontal flow. This is the current user-proposed exploration direction, not approval of a finished logo. The remaining construction question is whether one continuous dragon form shapes the lettering or whether the individual letterforms are sculpted into dragon-like shapes. The instruction not to generate before discussion and explicit request remains in force.
+
+
+The user resolved the construction question: choose one continuous dragon form flowing through the wordmark, rather than individual letters sculpted into dragon-like shapes. This is approved for exploration only; the final design remains open and the no-generation-until-explicit-request instruction remains active.
