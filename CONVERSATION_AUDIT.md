@@ -153,3 +153,8 @@ The user refined the initial standalone-symbol exploration with a more specific 
 
 
 The user resolved the construction question: choose one continuous dragon form flowing through the wordmark, rather than individual letters sculpted into dragon-like shapes. This is approved for exploration only; the final design remains open and the no-generation-until-explicit-request instruction remains active.
+
+
+### Dragon head clarification — 21 December 2026
+
+The user answered **“Recognisable”** when asked whether the dragon should have a clearly recognisable head or a more subtle, streamlined one. This confirms a recognisable dragon head for the current wordmark exploration. The working interpretation is a defined snout and restrained identifying features; horns are a possible design detail, not a separately approved requirement. The head is positioned towards the final **s** in the continuous horizontal dragon-wordmark concept. This is not approval of final artwork and does not change the instruction to wait for an explicit generation request.
