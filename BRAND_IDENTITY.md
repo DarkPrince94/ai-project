@@ -1,7 +1,7 @@
 # be.eaze.ness — Brand Identity
 
 **Status:** Discovery in progress  
-**Last updated:** 21 December 2026 — logo exploration added  
+**Last updated:** 21 December 2026  
 **Authority:** The user/founder makes final brand decisions. Assistant suggestions remain proposals unless explicitly approved.
 
 ## 1. Brand ambition
@@ -16,7 +16,7 @@ Approachability should come from the experience — clarity, simplicity, thought
 **Approved.** This is a standing requirement for the brand's look and feel.
 
 ### 2.2 Reference: Apple
-**Approved as a creative reference.** The user identified Apple as the closest reference. This means learning from qualities such as restraint, clarity, confidence, polish, and strong product presentation. It does not mean copying Apple's logo, proprietary assets, or exact identity.
+**Approved as a creative reference.** The user identified Apple as the closest reference. This means learning from qualities such as restraint, clarity, confidence, polish, and strong product presentation.
 
 ### 2.3 Combined expression
 **Approved.** Use a combination of:
@@ -60,7 +60,6 @@ The user explicitly chose to keep both candidates open and finalize later. This 
 - Final primary, secondary, accent, and neutral colours.
 - Exact colour values and usage ratios.
 - Whether orange should be vivid/fire-like or more restrained.
-- Logo concept, wordmark, symbol, and variants.
 - Typography and multilingual typography system.
 - Iconography, illustration, photography, layout, spacing, motion, and sound.
 - Light/dark theme behaviour and detailed product UI design.
@@ -70,7 +69,6 @@ The user explicitly chose to keep both candidates open and finalize later. This 
 
 - Do not confuse a visual reference with a decision to copy that brand.
 - Do not convert an assistant's mock palette or recommendation into an approved colour system.
-- Do not generate or commission logo/image assets unless the user explicitly requests that output.
 - Preserve the balance: premium and sophisticated, but effortless and welcoming.
 - The founder has final authority over all brand decisions.
 
