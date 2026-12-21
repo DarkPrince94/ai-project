@@ -133,3 +133,8 @@ The user wants the horns to sit **between prominent and subtle**: clearly visibl
 ### Dragon character — 21 December 2026
 
 The user chose a **majestic and powerful** overall character for the dragon. The intended presence is commanding and distinguished, with authority and stature, while remaining refined rather than aggressive, ornate, or fantasy/gaming-like. Preserve the established premium global-technology identity. This is a character-direction decision for exploration, not approval of final artwork. No generation until the user explicitly requests it.
+
+
+### Dragon expression — 21 December 2026
+
+The user chose a **calm but commanding** expression. The dragon should communicate quiet authority, composure, and confidence; it must feel powerful without appearing angry, aggressive, or threatening. This refines the majestic-and-powerful character direction for exploration only, not final artwork approval. No generation until explicitly requested.
