@@ -42,4 +42,4 @@ The current repository is documentation/design stage. Application stack, databas
 
 ## Brand direction status
 
-Approved brand principles and the current exploratory visual direction are maintained in [BRAND_IDENTITY.md](BRAND_IDENTITY.md). The identity must communicate premium global technology while making the product feel effortless and approachable. Apple is the user's chosen reference, combining understated elegance with bold, high-impact presentation. No final palette, logo, typography, or visual system has been approved yet.
+Approved brand principles and the current exploratory visual direction are maintained in [BRAND_IDENTITY.md](BRAND_IDENTITY.md). The identity must communicate premium global technology while making the product feel effortless and approachable. Apple is the user's chosen reference, combining understated elegance with bold, high-impact presentation. No final palette, typography, or visual system has been approved yet.
