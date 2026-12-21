@@ -1068,3 +1068,10 @@ The user chose a **recognisable dragon head**, not a subtle or abstract head. Th
 **Status:** User-selected direction for exploration; not final artwork.
 
 The user chose a **profile-view dragon head**, facing in the direction of the horizontal wordmark flow towards the final **s**. It must remain visually connected to the single continuous dragon body that travels through and helps shape **be.eaze.ness**, rather than appearing as a detached icon. The recognisable head, profile orientation, and continuous flow are now the working concept. Exact proportions and detailing remain open. No generation until explicitly requested.
+
+
+### Dragon horn prominence clarified — 21 December 2026
+
+**Status:** User-selected direction for exploration; not final artwork.
+
+The user specified a balanced horn treatment: **not too prominent and not too subtle**. Horns should be visible and help communicate the recognisable dragon head, while remaining proportionate and restrained rather than becoming the dominant feature. Exact silhouette, curvature, and placement remain undecided. No generation until the user explicitly requests it.
