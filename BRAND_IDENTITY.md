@@ -1,7 +1,7 @@
 # be.eaze.ness — Brand Identity
 
 **Status:** Discovery in progress  
-**Last updated:** 21 December 2026  
+**Last updated:** 21 December 2026 — logo exploration added  
 **Authority:** The user/founder makes final brand decisions. Assistant suggestions remain proposals unless explicitly approved.
 
 ## 1. Brand ambition
@@ -81,4 +81,21 @@ The user explicitly chose to keep both candidates open and finalize later. This 
 | 21 Dec 2026 | Premium global-tech positioning established. | Approved |
 | 21 Dec 2026 | Apple selected as reference; understated elegance combined with bold, high-impact presentation. | Approved |
 | 21 Dec 2026 | Dark royal blue with fire orange explored; earlier beige/brushed-copper direction retained as exploration only. | Proposed / unresolved |
-| 21 Dec 2026 | Deep Green Luxury (#123524 / #C6B58B / #F1EEE5) and Deep Blue Luxury (#0B1740 / #C5AD80 / #000000) retained as two candidates for later comparison. | Exploratory options retained; neither approved |
+| 21 Dec 2026 | Standalone symbol selected as the first logo direction to explore; user wants a dragon integrated. Dragon treatment remains unresolved; no asset generation until explicitly requested. | Approved exploration direction; design unresolved |\n| 21 Dec 2026 | Deep Green Luxury (#123524 / #C6B58B / #F1EEE5) and Deep Blue Luxury (#0B1740 / #C5AD80 / #000000) retained as two candidates for later comparison. | Exploratory options retained; neither approved |
+
+
+## 7. Logo exploration — 21 December 2026
+
+The user selected a **standalone symbol** as the first logo direction to explore and expressed a clear preference to **integrate a dragon** into the logo.
+
+**Status:** Approved direction for exploration; final logo design is not approved.
+
+Design discussion must establish the dragon's treatment before any image generation:
+- Whether it is a recognisable dragon silhouette or a more abstract/hidden dragon form remains unresolved.
+- The symbol should be distinctive and work independently at small sizes, including as an app icon.
+- Keep the established premium global-technology positioning: sophisticated, restrained, confident, and approachable.
+- Avoid defaulting to a gaming/esports or cryptocurrency aesthetic through aggressive detailing, flames, or ornamental excess unless the user explicitly chooses that direction.
+- No logo asset, mockup, or image is to be generated until the user explicitly asks after the concept discussion.
+
+The assistant's earlier suggested directions (abstract dragon, integrated/coiled dragon, and Eastern-inspired dragon) are exploratory proposals only. None has been selected.
+
