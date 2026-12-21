@@ -108,3 +108,8 @@ The initial preference was to explore a standalone symbol with a dragon. The use
 **Status:** User-proposed active exploration direction; not a final logo approval. This latest wordmark concept takes precedence for the current exploration while preserving the earlier standalone-symbol preference as discussion history.
 
 The user prefers the dragon to flow horizontally. The exact construction remains open: whether the dragon is one continuous form that flows through and shapes the lettering, or whether the letterforms themselves are sculpted into dragon-like shapes. Priorities: preserve immediate readability of the exact brand name, create a coherent dragon from tail to head, and maintain a restrained, premium, distinctive technology identity. Avoid gaming/esports styling. Do not generate until the user explicitly requests it after discussion.
+
+
+### Construction clarified — 21 December 2026
+
+The user chose **one continuous dragon form flowing through the wordmark**, rather than making each individual letter independently dragon-shaped. The dragon should travel horizontally from tail near the initial **b** towards its head at the final **s**, interacting with and helping shape the lettering while keeping **be.eaze.ness** immediately legible. This resolves the construction choice for the current exploration; it does not approve a final design or authorise generation.
