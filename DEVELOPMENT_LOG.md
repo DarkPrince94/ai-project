@@ -1,9 +1,9 @@
 # AI Project --- Master Development & Learning Log
 
-**Document version:** 1.0\
-**Status:** Initial consolidated release\
-**Last updated:** 25 November 2026\
-**Project stage:** Development environment setup
+**Document version:** 2.0\
+**Status:** Updated master log; product design and requirements consolidated\
+**Last updated:** 21 December 2026\
+**Project stage:** Product discovery and requirements definition; application implementation not yet started
 
 > This is the project's single source of truth for decisions, setup,
 > development, testing, debugging, deployment, maintenance, and
@@ -896,3 +896,73 @@ procedure.
     to GitHub.
 6.  Decide the MVP and technical architecture before creating
     application scaffolding.
+
+
+---
+
+# 13. Project status and scope correction — 21 December 2026
+
+## 13.1 Project identity and separation
+
+- **be.eaze.ness** is the accepted name of the umbrella AI business platform.
+- The **AI Social Media & Marketing Platform** is a separate, standalone product being designed to be independently sellable. It may integrate into be.eaze.ness later.
+- The marketing product must not depend on be.eaze.ness to operate, and its boundaries/interfaces should make later integration possible without a rebuild.
+- Do not confuse the AI Marketing Platform with the core be.eaze.ness business-management product.
+- The December 21 discussion explicitly prioritised building the core business-management product first, then returning to the social-media/marketing capability. The marketing product remains a separate product scope, not erased.
+
+## 13.2 Current product-design status
+
+The December 21 discussion has established a substantial onboarding and platform experience. Detailed approved requirements are in `PRODUCT_REQUIREMENTS.md`. Social/marketing exploration and its first-release boundaries are in `SOCIAL_MARKETING_PLATFORM.md`.
+
+Current confirmed design principles:
+- The owner describes their business naturally; the AI listens, asks relevant follow-up questions, and organises the information.
+- Never assume. Always confirm when information is unclear or when a material setting is being established.
+- Use the owner's language and conversational style; do not make onboarding feel like a long form.
+- Show step-level and overall progress, but allow pause, resume, and deferral.
+- An incomplete setup must not prevent use of unrelated available functionality.
+- Personalise the dashboard while keeping platform navigation, settings, and option locations uniform.
+- Keep the AI assistant accessible throughout the platform.
+- Distinguish operational alerts from in-app business-improvement recommendations.
+- Use deterministic application services for calculations and record mutations; AI explains and coordinates but does not invent authoritative data.
+
+## 13.3 Onboarding sequence agreed to date
+
+1. Preferred language is selected before any AI greeting or conversation.
+2. AI greets the owner, learns technology comfort/preferences, and can adapt for accessibility or interaction difficulties.
+3. Owner describes the first business in their own words.
+4. AI establishes what the business does, its products/services, operating models, country and relevant local settings, and approximate size through adaptive conversation.
+5. If the owner has not already clearly explained locations, ask whether this same business has other branches/locations. Explain that a branch is another location of the same business.
+6. Only after the current business and its branches are understood, ask whether the owner also owns/runs other separate businesses. Explain the distinction.
+7. Configure each additional business separately, only after the first business is sufficiently set up.
+8. Existing information import is optional and can happen during onboarding or later.
+9. Create/adapt the business dashboard when enough confirmed information is available.
+
+This is an adaptive sequence, not a rigid questionnaire. If the owner supplies information early, use it. If the meaning is unclear, ask. Do not repeat questions already answered clearly and confirmed.
+
+## 13.4 Important current boundaries
+
+- Current product design and requirements are not the same as implemented features.
+- The repository currently has no application source code or technical application scaffold.
+- No technology stack, database, AI provider, deployment design, or final MVP architecture has been approved in the current recovered material.
+- Costs/pricing and paid external services were intentionally left out of the initial social-platform scope discussion; costs are for later consideration. Do not invent a cost model.
+- The user's latest confirmed design discussion ended after agreeing to conversational business reports. The assistant's next proposed question was recurring/scheduled reports; the user had not yet answered it.
+
+## 13.5 Repository state at time of this update
+
+- Repository: `DarkPrince94/ai-project`
+- Default branch: `main`
+- Repository is private; read/write access was confirmed in the conversation.
+- Before this update, the root contained only `.gitattributes`, `.gitignore`, and `DEVELOPMENT_LOG.md`.
+- The old master log's November 25 status incorrectly described the private GitHub repository as not yet confirmed. This has now been superseded by the December 21 repository verification.
+- No application implementation was found or represented as implemented.
+
+## 13.6 Logging policy from now on
+
+- Keep this file as the chronological technical/development master log.
+- Keep approved product requirements in `PRODUCT_REQUIREMENTS.md`.
+- Keep the separate marketing product's scope and exploration in `SOCIAL_MARKETING_PLATFORM.md`.
+- Keep decisions, unresolved questions, and changes in `DECISIONS_AND_OPEN_QUESTIONS.md`.
+- Keep the conversation-by-conversation evidence and coverage limits in `CONVERSATION_AUDIT.md`.
+- Update the relevant documents in the same change whenever a decision is approved or a status changes.
+- Label each item as approved, proposed, deferred, implemented, tested, verified, or awaiting verification. Never turn an assistant recommendation into an approved decision without the user's acceptance.
+- Preserve superseded decisions as history and clearly identify the current rule.
