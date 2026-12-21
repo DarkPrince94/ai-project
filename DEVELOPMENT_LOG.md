@@ -1003,3 +1003,19 @@ For every meaningful project decision:
 **Operational limitation:** This procedure runs when the assistant is actively working in a project conversation with repository access. It is not a background process and cannot write to GitHub while no conversation/tool session is active. The user should not have to repeatedly remind the assistant during active project work.
 
 **Status:** Procedure documented; no external background automation has been configured.
+
+
+---
+
+# 15. Palette candidates retained for later comparison — 21 December 2026
+
+The user reviewed two combinations side by side and decided to keep both available rather than finalise the brand palette now.
+
+| Candidate | Colours | Status |
+|---|---|---|
+| Deep Green Luxury | Deep green **#123524**, champagne **#C6B58B**, warm ivory **#F1EEE5** | Exploratory candidate retained |
+| Deep Blue Luxury | Almost-black royal blue **#0B1740**, muted champagne **#C5AD80**, absolute black **#000000** | Exploratory candidate retained |
+
+The user has **not** approved either as the final brand palette. Retaining both is the only approved decision at this stage. Exact colour roles, usage ratios, accessibility/contrast rules, and the final palette remain open.
+
+Next design step: apply both candidates to the same representative be.eaze.ness product interface and compare them before requesting a final choice. Do not silently promote either candidate to approved brand tokens.
