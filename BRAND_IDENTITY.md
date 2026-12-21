@@ -118,3 +118,8 @@ The user chose **one continuous dragon form flowing through the wordmark**, rath
 ### Dragon head clarification — 21 December 2026
 
 The user chose a **recognisable dragon head**, rather than a subtle or abstract head. The design should communicate a dragon clearly, with a defined snout and recognisable features; horns may be used with restraint. Keep the head elegant and integrated into the final **s** area, not aggressive or fantasy/gaming-styled. This resolves the head-recognition question for the current exploration only; proportions, exact features, and final artwork remain open. No generation until the user explicitly requests it.
+
+
+### Dragon head orientation — 21 December 2026
+
+The user selected a **profile view** for the recognisable dragon head, facing along the horizontal wordmark's direction towards the final **s**. The head should read as part of the same continuous dragon flowing through the lettering, not as a detached emblem. This settles orientation for exploration only; final proportions, anatomy, and artwork remain open. Do not generate until explicitly requested.
