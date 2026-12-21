@@ -81,4 +81,4 @@ The user explicitly chose to keep both candidates open and finalize later. This 
 | 21 Dec 2026 | Premium global-tech positioning established. | Approved |
 | 21 Dec 2026 | Apple selected as reference; understated elegance combined with bold, high-impact presentation. | Approved |
 | 21 Dec 2026 | Dark royal blue with fire orange explored; earlier beige/brushed-copper direction retained as exploration only. | Proposed / unresolved |
-| 21 Dec 2026 | Standalone symbol selected as the first logo direction to explore; user wants a dragon integrated. Dragon treatment remains unresolved; no asset generation until explicitly requested. | Approved exploration direction; design unresolved |\n| 21 Dec 2026 | Deep Green Luxury (#123524 / #C6B58B / #F1EEE5) and Deep Blue Luxury (#0B1740 / #C5AD80 / #000000) retained as two candidates for later comparison. | Exploratory options retained; neither approved |
+| 21 Dec 2026 | Deep Green Luxury (#123524 / #C6B58B / #F1EEE5) and Deep Blue Luxury (#0B1740 / #C5AD80 / #000000) retained as two candidates for later comparison. | Exploratory options retained; neither approved |
