@@ -113,3 +113,8 @@ The user prefers the dragon to flow horizontally. The exact construction remains
 ### Construction clarified — 21 December 2026
 
 The user chose **one continuous dragon form flowing through the wordmark**, rather than making each individual letter independently dragon-shaped. The dragon should travel horizontally from tail near the initial **b** towards its head at the final **s**, interacting with and helping shape the lettering while keeping **be.eaze.ness** immediately legible. This resolves the construction choice for the current exploration; it does not approve a final design or authorise generation.
+
+
+### Dragon head clarification — 21 December 2026
+
+The user chose a **recognisable dragon head**, rather than a subtle or abstract head. The design should communicate a dragon clearly, with a defined snout and recognisable features; horns may be used with restraint. Keep the head elegant and integrated into the final **s** area, not aggressive or fantasy/gaming-styled. This resolves the head-recognition question for the current exploration only; proportions, exact features, and final artwork remain open. No generation until the user explicitly requests it.
