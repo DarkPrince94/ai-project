@@ -1061,3 +1061,10 @@ The user selected a single continuous dragon form that flows through the **be.ea
 **Status:** User-selected direction for exploration; not final artwork.
 
 The user chose a **recognisable dragon head**, not a subtle or abstract head. The head should read clearly as a dragon, with a defined snout and restrained identifying features; subtle horns are a possible treatment, not a mandatory locked detail. It should finish near the final **s** of the horizontally flowing **be.eaze.ness** wordmark without becoming aggressive, ornate, or gaming/esports-like. Maintain immediate wordmark readability and premium global-tech restraint. Exact anatomy and integration remain open. No image/logo generation until the user explicitly requests it.
+
+
+### Dragon head orientation selected — 21 December 2026
+
+**Status:** User-selected direction for exploration; not final artwork.
+
+The user chose a **profile-view dragon head**, facing in the direction of the horizontal wordmark flow towards the final **s**. It must remain visually connected to the single continuous dragon body that travels through and helps shape **be.eaze.ness**, rather than appearing as a detached icon. The recognisable head, profile orientation, and continuous flow are now the working concept. Exact proportions and detailing remain open. No generation until explicitly requested.
