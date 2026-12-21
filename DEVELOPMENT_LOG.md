@@ -1036,3 +1036,14 @@ Status and boundaries:
 - Maintain the approved premium global-technology direction and avoid unrequested gaming/esports or cryptocurrency styling.
 
 Next discussion point: establish how literal or abstract the dragon should be before any visual generation.
+
+
+## 16. Brand identity and logo exploration — 21 December 2026 (continued)
+
+### Dragon-formed wordmark direction
+
+**Status:** User-proposed active exploration; not final approval or implementation.
+
+The user refined the initial standalone-symbol/dragon idea into a wordmark concept: a dragon flows horizontally through the exact brand name **be.eaze.ness**, with the tail towards the initial **b** and the head towards the final **s**. The user confirmed the horizontal-flow approach.
+
+The earlier standalone-symbol preference remains part of the decision history, but this newer dragon-formed wordmark is the current exploration direction. The construction is still unresolved: either one continuous dragon form flows through and shapes the letters, or the letterforms themselves are sculpted into dragon-like shapes. The next discussion should settle that distinction. Keep the word immediately readable and the execution premium, restrained, and distinctive. No image/logo generation until the user explicitly requests it.
