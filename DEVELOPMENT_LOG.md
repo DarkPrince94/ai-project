@@ -1085,3 +1085,10 @@ The user specified a balanced horn treatment: **not too prominent and not too su
 ### 21 December 2026 — Dragon expression
 
 **Status: User-selected exploration direction; not final artwork.** The dragon's expression should be **calm but commanding**—composed, confident, and quietly authoritative. It should communicate power without anger, aggression, or threat. This refines the majestic-and-powerful character direction. Do not generate until the user explicitly requests it.
+
+
+### 21 December 2026 — Logo prompt and free-tool shortlist
+
+A reusable brief was supplied for the current **be.eaze.ness** dragon-formed wordmark: one continuous horizontal dragon, tail at the initial **b**, recognisable profile head towards the final **s**, balanced horns, majestic and powerful character, calm-but-commanding expression, and immediately readable lowercase lettering. The prompt specifies a monochrome first pass and excludes gaming/esports, crypto, aggressive fantasy, flames, and ornamental excess.
+
+The assistant recommended Wixel/Wix Logo Maker and Adobe Express as the first concept-exploration tools, with Recraft, Canva, and LOGO.com as alternatives. This is advice only; no generator has been selected by the user and no logo has been generated or approved. Check current free-plan limits, export availability, and commercial-use rights. Explicit user authorisation is still required before image generation.
