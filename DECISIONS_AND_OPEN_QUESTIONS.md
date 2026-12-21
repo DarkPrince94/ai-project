@@ -88,6 +88,8 @@ The last assistant question asked whether owners should schedule recurring repor
 | D-034 | Blue/orange palette exploration | **Exploratory only.** Darker royal blue with fire orange was discussed. No exact palette, hex values, colour roles, or final orange intensity is approved. |
 | D-035 | Beige/copper alternatives | **Exploratory only.** Deep royal blue with beige or brushed copper was considered. Neither is approved as the final palette. |
 
+| D-036 | Retain two luxury palette candidates | **Exploratory options retained; neither approved.** Deep Green Luxury: #123524 / #C6B58B / #F1EEE5. Deep Blue Luxury: #0B1740 / #C5AD80 / #000000. User explicitly wants both kept for now and finalised later. Compare both in the same product interface before selecting. |
+
 ### Brand questions still open
 
 1. Confirm the final colour palette and exact colour roles.
