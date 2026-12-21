@@ -1,6 +1,6 @@
 # Decisions and Open Questions
 
-**Last updated:** 21 December 2026 — brand direction additions
+**Last updated:** 21 December 2026 — logo exploration additions
 
 This register separates user-approved decisions from assistant proposals and unanswered questions. If a decision changes, preserve the earlier decision in the history and state the new current rule.
 
@@ -96,3 +96,14 @@ The last assistant question asked whether owners should schedule recurring repor
 2. Decide whether orange should be vivid/fire-like or more restrained.
 3. Define typography, logo, iconography, spacing, motion, and visual-system rules.
 4. Translate the brand direction into product UI principles without compromising effortless usability.
+
+
+### Logo exploration — 21 December 2026
+
+| ID | Decision / direction | Current rule / status |
+|---|---|---|
+| D-037 | First logo direction | **Approved for exploration:** begin with a standalone symbol. |
+| D-038 | Dragon integration | **User-directed concept:** integrate a dragon into the logo symbol. The dragon's visual treatment is not yet decided; this is not approval of a finished design. |
+
+**Logo guardrails:** Do not generate logo assets, mockups, or images until the user explicitly requests generation after discussing the concept. A recognisable silhouette versus a more abstract/hidden dragon remains the immediate open question. Keep the premium global-technology direction; avoid default gaming/esports or cryptocurrency styling.
+
