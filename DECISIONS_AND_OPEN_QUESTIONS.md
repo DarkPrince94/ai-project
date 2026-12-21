@@ -1,0 +1,78 @@
+# Decisions and Open Questions
+
+**Last updated:** 21 December 2026
+
+This register separates user-approved decisions from assistant proposals and unanswered questions. If a decision changes, preserve the earlier decision in the history and state the new current rule.
+
+## A. Approved / hardlocked decisions
+
+| ID | Decision | Current rule |
+|---|---|---|
+| D-001 | Product identity | be.eaze.ness is the umbrella AI business platform. |
+| D-002 | Separate marketing product | AI Social Media & Marketing Platform is a standalone, independently operable product that may integrate later. |
+| D-003 | Product priority | Prioritise the core business-management product before returning to social-media features. |
+| D-004 | Owner-first interaction | Onboarding is a normal conversation, not a long form. |
+| D-005 | Language first | Select preferred interaction language before the first AI greeting. |
+| D-006 | Language flexibility | Do not assume the country's dominant language is the owner's preferred language. |
+| D-007 | Confirmation | Never assume; always confirm unclear or material information. |
+| D-008 | Adaptive conversation | Use information already supplied; ask only relevant follow-ups and clarify ambiguity. |
+| D-009 | Progress and pause | Show onboarding progress; allow pause, resume, skip/defer, and "I don't know yet". |
+| D-010 | Incomplete setup | Do not block unrelated platform use because onboarding is incomplete. |
+| D-011 | Country settings | Use owner-specified country to research relevant settings; show and confirm currency, taxation, etc. before applying. |
+| D-012 | Multiple operating models | One business can operate through multiple models simultaneously; models can change without erasing history. |
+| D-013 | Business size | Ask approximate size where useful; optional and editable; never restrict features due to small size. |
+| D-014 | Branches | Ask explicitly about branches of the same business and explain what that means. |
+| D-015 | Separate businesses | Ask about other separate businesses only after the first business and its branches are handled. |
+| D-016 | Multiple businesses | One owner can manage multiple businesses; each has separate workspace/records and an owner-level overview. |
+| D-017 | Offerings | A business may offer products, services, or both. |
+| D-018 | Import | Existing information import is optional during onboarding and later; extracted data requires review/confirmation. |
+| D-019 | Dashboard | Dashboard is personalised; navigation/settings/options remain uniform across business types. |
+| D-020 | Persistent AI | AI assistant accessible throughout the platform, with context-aware help. |
+| D-021 | Notifications | Important operational alerts are distinct from improvement recommendations. |
+| D-022 | Recommendations | Business-improvement recommendations are in-app only, not push notifications. |
+| D-023 | Insights | Dedicated Business Insights section. |
+| D-024 | Reports | Conversational reports use confirmed records and deterministic calculations; clearly disclose financial categories, pending/disputed/reversed items, date range, currency, filters, and calculation basis; view/export supported. |
+| D-025 | Marketing language | Marketing product must support native fluency in English, Urdu, Roman Urdu, Sindhi, Pashto, and Punjabi; interaction and content languages independently configurable. |
+| D-026 | Marketing voice | Voice is a definite/core requirement for the separate marketing product. |
+| D-027 | Competitor-post alerts | Initial marketing competitor feature only notifies about posts relevant to the client's business and competitor set. |
+| D-028 | Deferred competitor analysis | Strategy analysis, online price comparison, and competitor product-performance analysis are later possibilities, not initial commitments. |
+| D-029 | Marketing cost planning | Costs/pricing intentionally deferred; do not add a cost model yet. |
+| D-030 | Research status | OnePost Cloud, Postsiva, SocialPlus, and DigiCard are a research shortlist, not verified recommendations or findings. |
+
+## B. Proposed by assistant, not yet approved
+
+| Item | Proposal | Status |
+|---|---|---|
+| Scheduled reports | Let owners schedule recurring weekly/monthly reports and control frequency/content. | Asked as next question; user has not answered. |
+| Report delivery | In-app delivery was suggested as a possibility, but no final delivery method approved. | Open. |
+
+## C. Open product questions
+
+1. Should owners schedule recurring reports? If yes, which frequencies, delivery channels, permissions, and controls?
+2. What is the detailed report catalogue, beyond conversational custom reports?
+3. What should the first usable MVP include beyond the requirements already approved?
+4. What is the detailed business setup data model and confirmation workflow?
+5. How should variations, packages, bundles, custom work, and changing product/service offerings be represented? This was previously identified as unresolved.
+6. What are the detailed branch-specific capabilities and consolidated owner-level views?
+7. What roles, permissions, audit logs, and approval levels are required for owners, partners, and employees?
+8. What are the detailed alert severity levels, channels, quiet hours, and owner controls?
+9. What should be included in the Business Insights section at launch, and what minimum data thresholds prevent misleading conclusions?
+10. What are the technology stack, database, architecture, AI provider/model, hosting, security, deployment, and integration choices? None are finalised in the currently available approved record.
+11. What exact first-release scope and publishing workflow are required for the separate social/marketing product?
+12. Which social platforms and official APIs/integrations are in scope, and what permissions are required?
+13. What competitor discovery/confirmation workflow and matching criteria should the marketing product use?
+14. Complete the competitor research for OnePost Cloud, Postsiva, SocialPlus, and DigiCard using verified sources.
+15. How should the two products expose their future integration interfaces without creating runtime dependency?
+
+## D. Deferred ideas / not first-release commitments
+
+- Competitor strategy analysis.
+- Online competitor price comparison.
+- Competitor product sales/performance inference.
+- Detailed marketing-product cost model and pricing.
+- Website, domain, hosting, e-commerce, catalogue, online ordering, customer chat, and payments were described as broad later directions in earlier planning; their exact release status is not finalised.
+- Recurring report scheduling remains undecided.
+
+## E. Next discussion point
+
+The last assistant question asked whether owners should schedule recurring reports (for example weekly sales summaries or monthly financial reports). Await the owner's answer before marking it approved.
