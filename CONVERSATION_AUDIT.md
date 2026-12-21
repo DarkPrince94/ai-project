@@ -173,3 +173,8 @@ The user specified that the dragon's horns should be neither too prominent nor t
 ### Dragon character clarification — 21 December 2026
 
 The user chose **“Majestic and powerful”** for the dragon's overall character. Record the intended feel as commanding, distinguished, and authoritative, while still refined rather than aggressive or fantasy-like. This is a direction for the current dragon-formed wordmark exploration, not approval of final artwork. The explicit instruction to discuss first and wait for a generation request remains active.
+
+
+### Dragon expression clarification — 21 December 2026
+
+The user chose **“Calm but commanding”** for the dragon's expression. The intended impression is composed, confident, and quietly authoritative: powerful without appearing angry, aggressive, or threatening. This is a concept direction only, not approval of final artwork; the instruction to discuss first and wait for an explicit generation request remains active.
