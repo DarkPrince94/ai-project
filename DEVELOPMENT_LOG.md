@@ -1075,3 +1075,8 @@ The user chose a **profile-view dragon head**, facing in the direction of the ho
 **Status:** User-selected direction for exploration; not final artwork.
 
 The user specified a balanced horn treatment: **not too prominent and not too subtle**. Horns should be visible and help communicate the recognisable dragon head, while remaining proportionate and restrained rather than becoming the dominant feature. Exact silhouette, curvature, and placement remain undecided. No generation until the user explicitly requests it.
+
+
+### 21 December 2026 — Dragon character direction
+
+**Status: User-selected exploration direction; not final artwork.** The dragon should feel **majestic and powerful**—commanding, distinguished, and authoritative, yet refined rather than aggressive or fantasy-like. This extends the current dragon-formed **be.eaze.ness** wordmark exploration (continuous horizontal form, recognisable profile head, balanced horns). Exact visual execution remains open. Do not generate until the user explicitly requests it.
