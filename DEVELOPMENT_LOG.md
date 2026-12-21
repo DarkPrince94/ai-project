@@ -1047,3 +1047,10 @@ Next discussion point: establish how literal or abstract the dragon should be be
 The user refined the initial standalone-symbol/dragon idea into a wordmark concept: a dragon flows horizontally through the exact brand name **be.eaze.ness**, with the tail towards the initial **b** and the head towards the final **s**. The user confirmed the horizontal-flow approach.
 
 The earlier standalone-symbol preference remains part of the decision history, but this newer dragon-formed wordmark is the current exploration direction. The construction is still unresolved: either one continuous dragon form flows through and shapes the letters, or the letterforms themselves are sculpted into dragon-like shapes. The next discussion should settle that distinction. Keep the word immediately readable and the execution premium, restrained, and distinctive. No image/logo generation until the user explicitly requests it.
+
+
+### Dragon wordmark construction decision — 21 December 2026
+
+**Status:** User-approved direction for exploration; not final artwork.
+
+The user selected a single continuous dragon form that flows through the **be.eaze.ness** wordmark, rather than sculpting each letter independently into a dragon-like shape. The path runs horizontally from tail near the initial **b** to head near the final **s**. The design should integrate the dragon with the lettering without sacrificing immediate wordmark readability. No asset generation until the user explicitly requests it.
