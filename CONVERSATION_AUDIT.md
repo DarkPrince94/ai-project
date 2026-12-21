@@ -126,3 +126,10 @@ If the user later provides full exports or additional chat transcripts, review e
 6. record the evidence and status here.
 
 This file must be updated whenever additional historical chats are reviewed.
+
+
+## 6. Brand identity discussion — 21 December 2026
+
+The current project conversation established that the user requires a consistently premium global-technology look and feel; selected Apple as the closest reference; and approved a combination of understated elegance and bold, high-impact presentation. The user explored deep royal blue with beige/brushed copper, then darker royal blue with fire orange. Exact palette examples were proposed by the assistant, but no exact colour values or final palette have been approved.
+
+The approved principles and exploratory status are recorded in BRAND_IDENTITY.md and DECISIONS_AND_OPEN_QUESTIONS.md. This entry is based on the conversation context available in this session.
