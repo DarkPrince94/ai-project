@@ -1,6 +1,6 @@
 # Decisions and Open Questions
 
-**Last updated:** 21 December 2026 — logo exploration additions
+**Last updated:** 21 December 2026
 
 This register separates user-approved decisions from assistant proposals and unanswered questions. If a decision changes, preserve the earlier decision in the history and state the new current rule.
 
@@ -94,5 +94,5 @@ The last assistant question asked whether owners should schedule recurring repor
 
 1. Confirm the final colour palette and exact colour roles.
 2. Decide whether orange should be vivid/fire-like or more restrained.
-3. Define typography, logo, iconography, spacing, motion, and visual-system rules.
+3. Define typography, iconography, spacing, motion, and visual-system rules.
 4. Translate the brand direction into product UI principles without compromising effortless usability.
