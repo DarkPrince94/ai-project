@@ -1019,3 +1019,20 @@ The user reviewed two combinations side by side and decided to keep both availab
 The user has **not** approved either as the final brand palette. Retaining both is the only approved decision at this stage. Exact colour roles, usage ratios, accessibility/contrast rules, and the final palette remain open.
 
 Next design step: apply both candidates to the same representative be.eaze.ness product interface and compare them before requesting a final choice. Do not silently promote either candidate to approved brand tokens.
+
+
+---
+
+# 16. Logo concept exploration — 21 December 2026
+
+The user selected a **standalone symbol** as the first logo direction and expressed a preference to integrate a **dragon** into the mark.
+
+Status and boundaries:
+- This is an approved direction for concept exploration, not a final logo approval.
+- Whether the dragon should be recognisable or abstract/hidden remains unresolved.
+- The assistant's suggested abstract, integrated/coiled, and Eastern-inspired treatments are proposals only.
+- No logo image, mockup, or asset has been generated or approved.
+- Do not generate anything until the user explicitly requests it after the concept discussion.
+- Maintain the approved premium global-technology direction and avoid unrequested gaming/esports or cryptocurrency styling.
+
+Next discussion point: establish how literal or abstract the dragon should be before any visual generation.
