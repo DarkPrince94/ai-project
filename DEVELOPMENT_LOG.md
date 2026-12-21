@@ -1080,3 +1080,8 @@ The user specified a balanced horn treatment: **not too prominent and not too su
 ### 21 December 2026 — Dragon character direction
 
 **Status: User-selected exploration direction; not final artwork.** The dragon should feel **majestic and powerful**—commanding, distinguished, and authoritative, yet refined rather than aggressive or fantasy-like. This extends the current dragon-formed **be.eaze.ness** wordmark exploration (continuous horizontal form, recognisable profile head, balanced horns). Exact visual execution remains open. Do not generate until the user explicitly requests it.
+
+
+### 21 December 2026 — Dragon expression
+
+**Status: User-selected exploration direction; not final artwork.** The dragon's expression should be **calm but commanding**—composed, confident, and quietly authoritative. It should communicate power without anger, aggression, or threat. This refines the majestic-and-powerful character direction. Do not generate until the user explicitly requests it.
