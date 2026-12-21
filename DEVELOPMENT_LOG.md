@@ -984,11 +984,11 @@ The user selected **Apple** as the closest reference and approved a combination 
 - understated, minimal elegance for the everyday brand identity;
 - bold, high-impact presentation when appropriate, such as product launches and showcases.
 
-This is a reference to qualities and presentation principles, not permission to copy Apple's logo, assets, or proprietary identity. The application itself should remain clean, intuitive, and exceptionally easy to use.
+This is a reference to qualities and presentation principles. The application itself should remain clean, intuitive, and exceptionally easy to use.
 
 ## 14.2 Exploratory colour discussion — not approved
 
-The user explored deep royal blue with beige or brushed copper, followed by darker royal blue with fire orange. Three assistant-proposed examples were shown: #101F46 with #FF5A1F; #17264D with #E94B16; and #0B1740 with #FF6B35. These are examples only. No palette, hex code, orange intensity, colour role, logo, typography, or complete visual system has been approved.
+The user explored deep royal blue with beige or brushed copper, followed by darker royal blue with fire orange. Three assistant-proposed examples were shown: #101F46 with #FF5A1F; #17264D with #E94B16; and #0B1740 with #FF6B35. These are examples only. No palette, hex code, orange intensity, colour role, typography, or complete visual system has been approved.
 
 ## 14.3 Ongoing decision-sync procedure
 
