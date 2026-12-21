@@ -15,6 +15,7 @@ This repository is the single source of truth for the project. Keep decisions, r
 | [SOCIAL_MARKETING_PLATFORM.md](SOCIAL_MARKETING_PLATFORM.md) | Separate standalone AI Social Media & Marketing Platform: exploration, agreed direction, initial boundaries, and later ideas. |
 | [DECISIONS_AND_OPEN_QUESTIONS.md](DECISIONS_AND_OPEN_QUESTIONS.md) | Decision register, status labels, unresolved questions, and next design steps. |
 | [CONVERSATION_AUDIT.md](CONVERSATION_AUDIT.md) | Available conversation-by-conversation reconstruction, source coverage, and explicit transcript gaps. |
+| [BRAND_IDENTITY.md](BRAND_IDENTITY.md) | Approved brand principles, visual direction, exploratory references, and unresolved identity decisions. |
 
 ## Project identity
 
@@ -37,3 +38,8 @@ This repository is the single source of truth for the project. Keep decisions, r
 The latest confirmed product-design work agreed to conversational business reports generated from confirmed records, with deterministic calculations and clear financial definitions. The next question raised—but not yet answered—was whether owners should schedule recurring reports.
 
 The current repository is documentation/design stage. Application stack, database, model/provider, detailed architecture, MVP implementation plan, and deployment remain unapproved unless subsequently recorded here.
+
+
+## Brand direction status
+
+Approved brand principles and the current exploratory visual direction are maintained in [BRAND_IDENTITY.md](BRAND_IDENTITY.md). The identity must communicate premium global technology while making the product feel effortless and approachable. Apple is the user's chosen reference, combining understated elegance with bold, high-impact presentation. No final palette, logo, typography, or visual system has been approved yet.
