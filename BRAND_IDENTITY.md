@@ -128,3 +128,8 @@ The user selected a **profile view** for the recognisable dragon head, facing al
 ### Dragon horn treatment — 21 December 2026
 
 The user wants the horns to sit **between prominent and subtle**: clearly visible enough to help identify the dragon, but not exaggerated or visually dominant. Keep their scale and shape balanced with the profile head and premium wordmark. Exact horn shape and placement remain open; this is an exploration preference, not final artwork approval. No generation until explicitly requested.
+
+
+### Dragon character — 21 December 2026
+
+The user chose a **majestic and powerful** overall character for the dragon. The intended presence is commanding and distinguished, with authority and stature, while remaining refined rather than aggressive, ornate, or fantasy/gaming-like. Preserve the established premium global-technology identity. This is a character-direction decision for exploration, not approval of final artwork. No generation until the user explicitly requests it.
