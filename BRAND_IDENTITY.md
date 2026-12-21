@@ -99,3 +99,12 @@ Design discussion must establish the dragon's treatment before any image generat
 
 The assistant's earlier suggested directions (abstract dragon, integrated/coiled dragon, and Eastern-inspired dragon) are exploratory proposals only. None has been selected.
 
+
+
+### Updated logo direction — 21 December 2026
+
+The initial preference was to explore a standalone symbol with a dragon. The user has now developed that concept into a **dragon-formed wordmark**: one dragon flows horizontally through the lettering, with its tail towards the initial **b** and its head towards the final **s** in **be.eaze.ness**.
+
+**Status:** User-proposed active exploration direction; not a final logo approval. This latest wordmark concept takes precedence for the current exploration while preserving the earlier standalone-symbol preference as discussion history.
+
+The user prefers the dragon to flow horizontally. The exact construction remains open: whether the dragon is one continuous form that flows through and shapes the lettering, or whether the letterforms themselves are sculpted into dragon-like shapes. Priorities: preserve immediate readability of the exact brand name, create a coherent dragon from tail to head, and maintain a restrained, premium, distinctive technology identity. Avoid gaming/esports styling. Do not generate until the user explicitly requests it after discussion.
