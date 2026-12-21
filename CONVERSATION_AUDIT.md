@@ -133,3 +133,15 @@ This file must be updated whenever additional historical chats are reviewed.
 The current project conversation established that the user requires a consistently premium global-technology look and feel; selected Apple as the closest reference; and approved a combination of understated elegance and bold, high-impact presentation. The user explored deep royal blue with beige/brushed copper, then darker royal blue with fire orange. Exact palette examples were proposed by the assistant, but no exact colour values or final palette have been approved.
 
 The approved principles and exploratory status are recorded in BRAND_IDENTITY.md and DECISIONS_AND_OPEN_QUESTIONS.md. This entry is based on the conversation context available in this session.
+
+
+## 7. Logo discussion — 21 December 2026
+
+The latest logo discussion in the current project conversation established:
+- The user chose **standalone symbol** as the first logo direction to explore.
+- The user wants a **dragon integrated into the logo**.
+- The user explicitly instructed: discuss the concept first, then generate only after agreement/explicit request.
+- The assistant presented abstract dragon, integrated/coiled dragon, and Eastern-inspired dragon as possible treatments. These remain assistant proposals, not user selections.
+- The final question left open is whether the dragon should be a recognisable silhouette or a more abstract form subtly embedded in the symbol.
+
+This update is based on the current conversation and recovered project context; it does not claim every historical project transcript has been read verbatim.
