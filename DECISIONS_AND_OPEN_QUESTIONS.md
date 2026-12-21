@@ -1,6 +1,6 @@
 # Decisions and Open Questions
 
-**Last updated:** 21 December 2026
+**Last updated:** 21 December 2026 — brand direction additions
 
 This register separates user-approved decisions from assistant proposals and unanswered questions. If a decision changes, preserve the earlier decision in the history and state the new current rule.
 
@@ -76,3 +76,21 @@ This register separates user-approved decisions from assistant proposals and una
 ## E. Next discussion point
 
 The last assistant question asked whether owners should schedule recurring reports (for example weekly sales summaries or monthly financial reports). Await the owner's answer before marking it approved.
+
+
+## F. Brand identity decisions and current direction
+
+| ID | Decision | Current rule / status |
+|---|---|---|
+| D-031 | Premium global-tech positioning | **Approved.** The brand's look and feel must consistently communicate premium global technology. Ease and accessibility must not dilute visual sophistication. |
+| D-032 | Apple as reference | **Approved as a reference, not a template.** Apple is the closest reference selected by the user. Do not copy its identity or assets. |
+| D-033 | Combined brand expression | **Approved.** Combine understated, minimal elegance for everyday identity with bold, high-impact presentation where appropriate (such as launches and showcases). The product interface remains clean, intuitive, and exceptionally easy to use. |
+| D-034 | Blue/orange palette exploration | **Exploratory only.** Darker royal blue with fire orange was discussed. No exact palette, hex values, colour roles, or final orange intensity is approved. |
+| D-035 | Beige/copper alternatives | **Exploratory only.** Deep royal blue with beige or brushed copper was considered. Neither is approved as the final palette. |
+
+### Brand questions still open
+
+1. Confirm the final colour palette and exact colour roles.
+2. Decide whether orange should be vivid/fire-like or more restrained.
+3. Define typography, logo, iconography, spacing, motion, and visual-system rules.
+4. Translate the brand direction into product UI principles without compromising effortless usability.
