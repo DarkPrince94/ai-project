@@ -158,3 +158,8 @@ The user resolved the construction question: choose one continuous dragon form f
 ### Dragon head clarification — 21 December 2026
 
 The user answered **“Recognisable”** when asked whether the dragon should have a clearly recognisable head or a more subtle, streamlined one. This confirms a recognisable dragon head for the current wordmark exploration. The working interpretation is a defined snout and restrained identifying features; horns are a possible design detail, not a separately approved requirement. The head is positioned towards the final **s** in the continuous horizontal dragon-wordmark concept. This is not approval of final artwork and does not change the instruction to wait for an explicit generation request.
+
+
+### Dragon head orientation clarification — 21 December 2026
+
+The user selected **profile** when asked whether the recognisable dragon head should face forward or in profile. The head faces along the wordmark's horizontal direction towards the final **s**, as part of the same continuous dragon form. This is an exploration decision only; no final artwork has been approved and the instruction not to generate without an explicit request remains active.
