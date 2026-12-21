@@ -129,3 +129,6 @@ The last assistant question asked whether owners should schedule recurring repor
 
 
 | D-044 | Dragon character | **User-selected direction for exploration; not final artwork.** The dragon should feel majestic and powerful: commanding, distinguished, and authoritative, while remaining refined rather than aggressive or fantasy-like. Maintain premium global-technology restraint. Exact visual execution remains open; no generation until explicitly requested. |
+
+
+| D-045 | Dragon expression | **User-selected direction for exploration; not final artwork.** The dragon's expression should be calm but commanding: composed, confident, and quietly authoritative, powerful without appearing angry, aggressive, or threatening. |
