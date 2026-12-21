@@ -1054,3 +1054,10 @@ The earlier standalone-symbol preference remains part of the decision history, b
 **Status:** User-approved direction for exploration; not final artwork.
 
 The user selected a single continuous dragon form that flows through the **be.eaze.ness** wordmark, rather than sculpting each letter independently into a dragon-like shape. The path runs horizontally from tail near the initial **b** to head near the final **s**. The design should integrate the dragon with the lettering without sacrificing immediate wordmark readability. No asset generation until the user explicitly requests it.
+
+
+### Dragon head direction clarified — 21 December 2026
+
+**Status:** User-selected direction for exploration; not final artwork.
+
+The user chose a **recognisable dragon head**, not a subtle or abstract head. The head should read clearly as a dragon, with a defined snout and restrained identifying features; subtle horns are a possible treatment, not a mandatory locked detail. It should finish near the final **s** of the horizontally flowing **be.eaze.ness** wordmark without becoming aggressive, ornate, or gaming/esports-like. Maintain immediate wordmark readability and premium global-tech restraint. Exact anatomy and integration remain open. No image/logo generation until the user explicitly requests it.
