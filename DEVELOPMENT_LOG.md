@@ -970,3 +970,36 @@ This is an adaptive sequence, not a rigid questionnaire. If the owner supplies i
 - Update the relevant documents in the same change whenever a decision is approved or a status changes.
 - Label each item as approved, proposed, deferred, implemented, tested, verified, or awaiting verification. Never turn an assistant recommendation into an approved decision without the user's acceptance.
 - Preserve superseded decisions as history and clearly identify the current rule.
+
+
+---
+
+# 14. Brand identity discovery and decision logging — 21 December 2026
+
+## 14.1 Approved brand direction
+
+The user established that be.eaze.ness must always look and feel like **premium global technology**. The product should be effortless and approachable, including for people who are not confident with technology, without diluting the sophistication or quality of the brand.
+
+The user selected **Apple** as the closest reference and approved a combination of two aspects of its presentation:
+- understated, minimal elegance for the everyday brand identity;
+- bold, high-impact presentation when appropriate, such as product launches and showcases.
+
+This is a reference to qualities and presentation principles, not permission to copy Apple's logo, assets, or proprietary identity. The application itself should remain clean, intuitive, and exceptionally easy to use.
+
+## 14.2 Exploratory colour discussion — not approved
+
+The user explored deep royal blue with beige or brushed copper, followed by darker royal blue with fire orange. Three assistant-proposed examples were shown: #101F46 with #FF5A1F; #17264D with #E94B16; and #0B1740 with #FF6B35. These are examples only. No palette, hex code, orange intensity, colour role, logo, typography, or complete visual system has been approved.
+
+## 14.3 Ongoing decision-sync procedure
+
+For every meaningful project decision:
+1. Identify whether it is user-approved, a proposal, an assistant recommendation, rejected, or unresolved.
+2. When approved, update the relevant source-of-truth document(s) in the same working session; update the decision register and chronological log where appropriate.
+3. Preserve previous decisions when superseded and record the new current rule and reason.
+4. Keep product requirements, brand direction, marketing-product scope, and technical implementation records in their appropriate documents.
+5. Verify successful repository writes before reporting that the change is saved.
+6. On resuming project work, consult the repository's current state before relying on older conversational notes.
+
+**Operational limitation:** This procedure runs when the assistant is actively working in a project conversation with repository access. It is not a background process and cannot write to GitHub while no conversation/tool session is active. The user should not have to repeatedly remind the assistant during active project work.
+
+**Status:** Procedure documented; no external background automation has been configured.
