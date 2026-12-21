@@ -123,3 +123,8 @@ The user chose a **recognisable dragon head**, rather than a subtle or abstract 
 ### Dragon head orientation — 21 December 2026
 
 The user selected a **profile view** for the recognisable dragon head, facing along the horizontal wordmark's direction towards the final **s**. The head should read as part of the same continuous dragon flowing through the lettering, not as a detached emblem. This settles orientation for exploration only; final proportions, anatomy, and artwork remain open. Do not generate until explicitly requested.
+
+
+### Dragon horn treatment — 21 December 2026
+
+The user wants the horns to sit **between prominent and subtle**: clearly visible enough to help identify the dragon, but not exaggerated or visually dominant. Keep their scale and shape balanced with the profile head and premium wordmark. Exact horn shape and placement remain open; this is an exploration preference, not final artwork approval. No generation until explicitly requested.
