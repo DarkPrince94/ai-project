@@ -96,3 +96,12 @@ Still unresolved: exact silhouette and geometry, level of detail, balance of str
 The user reviewed the first refined dragon-sigil concept and said: **“i like it.”**
 
 **Status: Positive approval of this iteration as the current preferred visual direction; not yet final production-logo approval.** Continue refinement from this concept rather than restarting or switching to the abstract direction. Preserve the approved concept's overall shape and character unless the user asks for a change. Exact production geometry, monochrome/app-icon validation, wordmark, palette, and vector master remain outstanding.
+
+
+## 9. Logo refinement preference after comparison — 24 December 2026
+
+The user reviewed three variations labelled Clean & Sharp, Elegant & Refined, and Bold & Minimal. The user said **Bold & Minimal** was the closest direction among those three, but explicitly preferred the **first refined dragon-sigil concept** over all three variations.
+
+**Current direction:** Keep the first refined concept as the visual baseline. Borrow only the restraint and simplified treatment suggested by Bold & Minimal: cleaner, sharper execution with unnecessary detail reduced. Do not replace the original with the third variation or redesign its character, face, neck, wings, proportions, or overall silhouette.
+
+The intervening heavily stylised, frightening crest was rejected and is not a design reference. The three-variation comparison is exploratory, not approved artwork. Before every further generation, present the proposed changes and wait for the user's explicit go-ahead.
