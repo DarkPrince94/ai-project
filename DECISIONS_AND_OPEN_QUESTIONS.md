@@ -1,6 +1,6 @@
 # Decisions and Open Questions
 
-**Last updated:** 21 December 2026
+**Last updated:** 24 December 2026
 
 This register separates user-approved decisions from assistant proposals and unanswered questions. If a decision changes, preserve the earlier decision in the history and state the new current rule.
 
@@ -114,3 +114,18 @@ The last assistant question asked whether owners should schedule recurring repor
 6. What device/emulator coverage, automated tests, manual release checks, store metadata, screenshots, declarations, and reviewer access are needed for each release?
 
 These are design questions, not reasons to claim implementation or store compliance already exists. Recheck Apple's and Google's current requirements at relevant milestones.
+
+
+## H. Logo concept direction
+
+| ID | Decision | Current rule / status |
+|---|---|---|
+| D-038 | Preferred logo concept | **Preferred for refinement, 24 Dec 2026; not final approval.** User prefers the dragon sigil from the first side-by-side concept comparison: a standalone, symmetrical mark using the dragon face, neck, and outward/rising wings, with Eastern elegance and Western strength. The abstract alternative was not preferred. Refine the symbol and test recognisability at app-icon size before treating any artwork as final. The mockup's colours, wordmark, tagline, effects, and exact geometry are not approved. |
+
+### Logo work still open
+
+1. Refine the dragon silhouette, proportions, geometry, and detail level.
+2. Ensure the standalone mark remains distinctive and legible at small app-icon sizes and in monochrome.
+3. Decide the wordmark typography and symbol/wordmark lockups.
+4. Revisit final palette independently; the concept mockup does not approve its colours.
+5. Produce clean, scalable production artwork only after the concept is approved.
