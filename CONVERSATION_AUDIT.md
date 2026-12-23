@@ -147,3 +147,8 @@ After the first refined dragon-sigil concept was established as the user's prefe
 The assistant then presented three exploratory variations: Clean & Sharp, Elegant & Refined, and Bold & Minimal. The user said Bold & Minimal was the closest of those three, **but preferred the first refined concept over all three**. The current instruction is to retain the first refined dragon and borrow only a cleaner, sharper, more minimal treatment. Do not replace or substantially redesign the original concept.
 
 This is a record of the user's feedback and current refinement direction, not final logo approval. The user requires a proposal and explicit go-ahead before each further logo generation.
+
+
+## 9. Final logo direction for current work and typography transition — 24 December 2026
+
+The user explicitly stopped further logo iterations, saying the first refined dragon logo already looks good and does not need flattening. The user directed that the first logo be kept. This supersedes the earlier proposal to keep refining it with a cleaner/minimal treatment: no more logo generations or edits unless the user explicitly reopens logo work. The next active task is selecting the wordmark font and broader typography system. Typography has not yet been selected or approved.
