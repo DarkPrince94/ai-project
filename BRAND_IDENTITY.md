@@ -89,3 +89,10 @@ The user reviewed two initial logo directions side by side and expressed a prefe
 **Status: Preferred direction for further refinement; not final logo approval.** The generated image is a concept exploration, not production-ready artwork. Preserve the preference for a symbol that is recognisable independently of the wordmark and remains legible at app-icon size. The abstract alternative was shown for comparison but was not selected as the preferred direction.
 
 Still unresolved: exact silhouette and geometry, level of detail, balance of strength and elegance, wordmark typography/lockup, monochrome performance, app-icon simplification, final colours, and production vector artwork. Do not treat the mockup's colours, wordmark, tagline, or effects as approved brand elements.
+
+
+## 8. First refined dragon-sigil review — 24 December 2026
+
+The user reviewed the first refined dragon-sigil concept and said: **“i like it.”**
+
+**Status: Positive approval of this iteration as the current preferred visual direction; not yet final production-logo approval.** Continue refinement from this concept rather than restarting or switching to the abstract direction. Preserve the approved concept's overall shape and character unless the user asks for a change. Exact production geometry, monochrome/app-icon validation, wordmark, palette, and vector master remain outstanding.
