@@ -129,3 +129,17 @@ These are design questions, not reasons to claim implementation or store complia
 3. Decide the wordmark typography and symbol/wordmark lockups.
 4. Revisit final palette independently; the concept mockup does not approve its colours.
 5. Produce clean, scalable production artwork only after the concept is approved.
+
+
+## I. Refined logo iteration feedback — 24 December 2026
+
+| ID | Decision | Current rule / status |
+|---|---|---|
+| D-039 | First refined dragon-sigil iteration | **User likes the generated iteration.** Continue refining from this visual direction; do not restart from the abstract option. This is positive approval of the current concept iteration, not final approval of production artwork, wordmark, colours, or complete identity. |
+
+### Remaining logo checks
+
+1. Refine only where needed while preserving the qualities the user liked.
+2. Validate the standalone mark in monochrome and at app-icon sizes.
+3. Resolve wordmark/lockups and final palette separately.
+4. Prepare production vector artwork only after explicit final approval.
