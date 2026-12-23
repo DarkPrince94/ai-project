@@ -143,3 +143,14 @@ These are design questions, not reasons to claim implementation or store complia
 2. Validate the standalone mark in monochrome and at app-icon sizes.
 3. Resolve wordmark/lockups and final palette separately.
 4. Prepare production vector artwork only after explicit final approval.
+
+
+## J. Logo refinement comparison — 24 December 2026
+
+| ID | Decision | Current rule / status |
+|---|---|---|
+| D-040 | Preserve first refined dragon; borrow bold/minimal restraint | **User-approved direction for further exploration, not final artwork approval.** User said Bold & Minimal was the closest of the three new variations, but still preferred the first refined dragon concept over all three. Keep the first refined concept as the baseline and make it cleaner, sharper, and less cluttered without changing its recognisable character or overall design. The frightening crest iteration was rejected and must not be used as a reference. |
+
+### Current logo refinement rule
+
+The first refined dragon-sigil remains the preferred concept. "Bold & Minimal" describes a quality to borrow—not a replacement design. Preserve the original face, neck, wings, proportions, personality, and silhouette. Further generation still requires a proposal followed by explicit user approval.
