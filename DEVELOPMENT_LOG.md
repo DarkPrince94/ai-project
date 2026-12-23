@@ -1049,3 +1049,27 @@ The user explicitly requires be.eaze.ness to be published on **both the Apple Ap
 ## 16.4 Verification rule
 
 When implementation begins, record the exact framework/toolchain and OS versions, current policy documents reviewed, supported-device matrix, test results, build identifiers, privacy/store declarations, and outstanding review risks. Never label the app store-compliant or ready for submission without evidence from the relevant checks.
+
+
+---
+
+# 17. Preferred logo concept recorded — 24 December 2026
+
+The user reviewed a side-by-side visual exploration of two be.eaze.ness logo directions and said they preferred the **left-hand dragon sigil**.
+
+## 17.1 Preferred direction
+
+- A standalone, symmetrical dragon emblem.
+- Core elements: face, neck, and outward/rising wings.
+- Desired character: Eastern elegance combined with Western strength; powerful, recognisable, and premium rather than cartoonish.
+- The symbol should be identifiable independently of the wordmark and should work at app-icon size.
+
+## 17.2 Status and boundaries
+
+**Status: Preferred concept for refinement; not final logo approval.** The user expressed a preference for this direction, but has not approved the exact generated artwork as the final logo.
+
+The comparison image is exploratory. Its exact geometry, colours, metallic effects, wordmark typography, and tagline are not approved. The abstract alternative was shown but was not selected as the preferred direction.
+
+## 17.3 Next design work
+
+Refine the dragon's silhouette and proportions; reduce unnecessary detail; test the standalone symbol at small sizes and in monochrome; explore appropriate wordmark lockups; and only then prepare production-ready vector artwork. Keep the brand palette unresolved until separately decided.
