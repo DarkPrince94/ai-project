@@ -60,7 +60,7 @@ The user explicitly chose to keep both candidates open and finalize later. This 
 - Final primary, secondary, accent, and neutral colours.
 - Exact colour values and usage ratios.
 - Whether orange should be vivid/fire-like or more restrained.
-- Typography and multilingual typography system.
+- Typography and multilingual typography system (now the active design topic).
 - Iconography, illustration, photography, layout, spacing, motion, and sound.
 - Light/dark theme behaviour and detailed product UI design.
 - Brand voice, messaging hierarchy, and launch presentation system.
@@ -105,3 +105,10 @@ The user reviewed three variations labelled Clean & Sharp, Elegant & Refined, an
 **Current direction:** Keep the first refined concept as the visual baseline. Borrow only the restraint and simplified treatment suggested by Bold & Minimal: cleaner, sharper execution with unnecessary detail reduced. Do not replace the original with the third variation or redesign its character, face, neck, wings, proportions, or overall silhouette.
 
 The intervening heavily stylised, frightening crest was rejected and is not a design reference. The three-variation comparison is exploratory, not approved artwork. Before every further generation, present the proposed changes and wait for the user's explicit go-ahead.
+
+
+## 10. Logo direction locked for now — 24 December 2026
+
+The user decided to stop further logo iterations and keep the **first refined dragon-sigil concept exactly as generated**. The user said it already looks good and does not need to be flattened or simplified. All later variations and cleanup attempts are not replacements for this preferred artwork.
+
+**Current status:** First refined dragon concept retained as the chosen logo direction for the current brand work. Do not generate more logo variations or make further logo edits unless the user explicitly reopens that work. The next active brand task is selecting the wordmark typeface and broader typography system. This does not by itself finalise palette, exact production/vector files, or the complete brand identity.
