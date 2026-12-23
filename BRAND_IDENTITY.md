@@ -1,7 +1,7 @@
 # be.eaze.ness — Brand Identity
 
 **Status:** Discovery in progress  
-**Last updated:** 21 December 2026  
+**Last updated:** 24 December 2026  
 **Authority:** The user/founder makes final brand decisions. Assistant suggestions remain proposals unless explicitly approved.
 
 ## 1. Brand ambition
@@ -80,3 +80,12 @@ The user explicitly chose to keep both candidates open and finalize later. This 
 | 21 Dec 2026 | Apple selected as reference; understated elegance combined with bold, high-impact presentation. | Approved |
 | 21 Dec 2026 | Dark royal blue with fire orange explored; earlier beige/brushed-copper direction retained as exploration only. | Proposed / unresolved |
 | 21 Dec 2026 | Deep Green Luxury (#123524 / #C6B58B / #F1EEE5) and Deep Blue Luxury (#0B1740 / #C5AD80 / #000000) retained as two candidates for later comparison. | Exploratory options retained; neither approved |
+
+
+## 7. Logo concept exploration — 24 December 2026
+
+The user reviewed two initial logo directions side by side and expressed a preference for the **dragon sigil** (left-hand concept): a symmetrical, standalone emblem built around a dragon face, neck, and outward/rising wings, combining Eastern elegance with Western strength.
+
+**Status: Preferred direction for further refinement; not final logo approval.** The generated image is a concept exploration, not production-ready artwork. Preserve the preference for a symbol that is recognisable independently of the wordmark and remains legible at app-icon size. The abstract alternative was shown for comparison but was not selected as the preferred direction.
+
+Still unresolved: exact silhouette and geometry, level of detail, balance of strength and elegance, wordmark typography/lockup, monochrome performance, app-icon simplification, final colours, and production vector artwork. Do not treat the mockup's colours, wordmark, tagline, or effects as approved brand elements.
