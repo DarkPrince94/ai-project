@@ -1111,3 +1111,22 @@ Therefore:
 **Status: User-approved refinement direction; artwork remains exploratory and not final.** The three variations do not replace the preferred baseline. Any next refinement should be a careful cleanup of the first refined concept, not a redesign.
 
 The user requires advance notice before each logo generation. Describe the specific proposed changes and wait for explicit approval before generating. No further generation is authorised by this log entry.
+
+
+---
+
+# 20. Logo direction retained; typography work begins — 24 December 2026
+
+## 20.1 User decision
+
+The user decided to stop further logo-generation iterations and keep the **first refined dragon-sigil concept exactly as created**. The user said it looks good and does not need to be flattened. The later generated alternatives and cleanup attempts are not replacements for this preferred logo.
+
+**Current rule:** Do not generate more logo variations or modify the logo unless the user explicitly reopens logo work. No additional image generation is needed for the current brand task.
+
+## 20.2 Next workstream: typography
+
+Typography is now the active brand-design task. The wordmark typeface and wider product typography system are not yet selected. Explore options in relation to the approved premium global-tech positioning, understated everyday elegance, confident but approachable character, readability, and multilingual support. Treat all proposed fonts and mockups as exploratory until the user approves a choice.
+
+## 20.3 Status
+
+This is a brand-direction decision only. It does not claim that final vector artwork, a complete identity system, or application implementation has been produced.
