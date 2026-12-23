@@ -285,3 +285,27 @@ See [DECISIONS_AND_OPEN_QUESTIONS.md](DECISIONS_AND_OPEN_QUESTIONS.md). The imme
 ## 12. Implementation status
 
 All requirements in this document are documented design decisions, not implemented functionality. As of 21 December 2026, the repository has no application source code or approved technical stack. Record implementation, tests, and verification separately in the development log.
+
+
+## 13. Mobile platforms and app-store release
+
+**Status: Approved standing product and engineering requirement — 24 December 2026.**
+
+be.eaze.ness is intended to be released as an app on both:
+- Apple's **App Store** for iOS/iPadOS as applicable.
+- Google's **Google Play Store** for Android.
+
+This requirement applies from product architecture and technology selection through implementation, QA, release preparation, and maintenance. Do not design a web-only product and treat mobile apps as a later afterthought.
+
+Engineering and product work must therefore:
+- Select a stack and architecture with credible support for both iOS and Android, and verify its current platform/toolchain requirements before committing to it.
+- Design responsive, touch-first interfaces that behave correctly across supported phone and tablet sizes, orientations, safe areas, and platform conventions.
+- Plan and test platform-specific capabilities and permissions deliberately (for example camera, microphone, photo/library access, notifications, files, and background behaviour only where needed).
+- Build privacy, data protection, account/data deletion, security, accessibility, reliability, performance, and network-resilience requirements into the product rather than postponing them to submission.
+- Review current Apple App Store Review Guidelines and Google Play policies, technical requirements, privacy declarations, and release requirements throughout development; policies and SDK/OS requirements can change.
+- Test actual release builds on representative iOS and Android devices/emulators, including installation, upgrades, core workflows, permission denial/recovery, poor connectivity, and crash/performance behaviour.
+- Prepare platform-specific store listings, screenshots, icons, age/content declarations, privacy disclosures, support/contact information, and review/demo access as applicable.
+
+Store acceptance is an external review decision and cannot be guaranteed by design documentation or internal tests. Record the exact policy/toolchain versions checked and the evidence from release testing when those stages occur.
+
+This requirement does not yet select a framework, programming language, backend, minimum OS version, device-support matrix, or release schedule. Those remain open technical decisions and must be evaluated against both stores before the stack is approved.
