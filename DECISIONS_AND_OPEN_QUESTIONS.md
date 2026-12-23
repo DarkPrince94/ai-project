@@ -96,3 +96,21 @@ The last assistant question asked whether owners should schedule recurring repor
 2. Decide whether orange should be vivid/fire-like or more restrained.
 3. Define typography, iconography, spacing, motion, and visual-system rules.
 4. Translate the brand direction into product UI principles without compromising effortless usability.
+
+
+## G. Mobile platform and store-release requirement
+
+| ID | Decision | Current rule / status |
+|---|---|---|
+| D-037 | iOS and Android release | **Approved, 24 Dec 2026.** be.eaze.ness is intended for release through both the Apple App Store and Google Play Store. Cross-platform compatibility, platform-specific requirements, privacy/security/accessibility, testing, and store-review readiness are constraints from architecture through release—not a later port. This does not yet approve a specific framework, stack, minimum OS version, or device matrix. |
+
+### Mobile engineering questions to resolve before stack approval
+
+1. Which cross-platform framework and native integration approach best satisfy the product requirements and both stores' current policies/toolchains?
+2. What minimum iOS and Android versions, phone/tablet sizes, and device capabilities will be supported?
+3. Which device capabilities are genuinely needed (camera, microphone, photo/library access, notifications, file access, background tasks), and what is the least-privilege permission design for each?
+4. What are the app's privacy/data lifecycle requirements, including account creation/deletion, user data export/deletion, consent, retention, and disclosures?
+5. What accessibility, localisation, right-to-left layout, offline/network recovery, security, and performance test matrices are required?
+6. What device/emulator coverage, automated tests, manual release checks, store metadata, screenshots, declarations, and reviewer access are needed for each release?
+
+These are design questions, not reasons to claim implementation or store compliance already exists. Recheck Apple's and Google's current requirements at relevant milestones.
