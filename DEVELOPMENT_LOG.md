@@ -1087,3 +1087,27 @@ The user reviewed the first refined dragon-sigil concept and responded: **“i l
 - **Generation control:** The user explicitly asked to be told before any logo generation. Before each further generation, describe the proposed changes and wait for the user's go-ahead. Do not generate another iteration merely because refinement is the next design step.
 
 Repository note: This entry records the decision and next-step constraints; it does not claim that production artwork or application implementation exists.
+
+
+---
+
+# 19. Logo refinement comparison and updated direction — 24 December 2026
+
+The user reviewed three exploratory variations: **Clean & Sharp**, **Elegant & Refined**, and **Bold & Minimal**.
+
+## 19.1 User feedback and current rule
+
+The user identified **Bold & Minimal** as the closest direction among the three, but explicitly said they still preferred the **first refined dragon-sigil concept** over all three variations.
+
+Therefore:
+- Keep the first refined dragon as the sole visual baseline.
+- Borrow the cleaner, bolder, less cluttered treatment suggested by Bold & Minimal.
+- Preserve the original design's face, neck, wings, proportions, personality, and overall silhouette.
+- Do not substitute the third variation or create a new dragon concept.
+- The frightening crest generated in the intervening iteration was rejected as too scary and is not a reference.
+
+## 19.2 Status and next step
+
+**Status: User-approved refinement direction; artwork remains exploratory and not final.** The three variations do not replace the preferred baseline. Any next refinement should be a careful cleanup of the first refined concept, not a redesign.
+
+The user requires advance notice before each logo generation. Describe the specific proposed changes and wait for explicit approval before generating. No further generation is authorised by this log entry.
