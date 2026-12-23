@@ -154,3 +154,14 @@ These are design questions, not reasons to claim implementation or store complia
 ### Current logo refinement rule
 
 The first refined dragon-sigil remains the preferred concept. "Bold & Minimal" describes a quality to borrow—not a replacement design. Preserve the original face, neck, wings, proportions, personality, and silhouette. Further generation still requires a proposal followed by explicit user approval.
+
+
+## K. Logo direction closed; typography is next — 24 December 2026
+
+| ID | Decision | Current rule / status |
+|---|---|---|
+| D-041 | Keep the first refined dragon logo; stop further iterations | **User decision.** Keep the first refined dragon-sigil concept exactly as created. The user said it looks good and does not need flattening. Do not generate additional logo versions or edit the logo unless the user explicitly reopens the subject. Later variations and cleanup attempts do not replace the first refined concept. |
+
+### Typography workstream
+
+Typography is now the active brand-design topic. The wordmark typeface and wider product typography system remain undecided. Evaluate options against the premium global-tech positioning, understated everyday elegance, confident character, approachability, legibility, and multilingual needs. Do not treat any assistant recommendation or visual sample as approved until the user selects it.
