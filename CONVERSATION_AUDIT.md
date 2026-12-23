@@ -138,3 +138,12 @@ The approved principles and exploratory status are recorded in BRAND_IDENTITY.md
 ## 7. First refined logo iteration feedback — 24 December 2026
 
 After the user selected the dragon sigil as the preferred direction, the assistant presented a first refined dragon-sigil concept. The user responded **“i like it.”** This confirms a positive preference for that generated iteration and makes it the current refinement baseline. It does not establish final production-logo approval. The user separately instructed the assistant to tell them before generating the logo; any further generation requires presenting the proposed changes and receiving explicit go-ahead first.
+
+
+## 8. Logo refinement comparison — 24 December 2026
+
+After the first refined dragon-sigil concept was established as the user's preferred baseline, the assistant generated an additional heavily stylised crest. The user rejected it as too scary and directed that the previous version be kept.
+
+The assistant then presented three exploratory variations: Clean & Sharp, Elegant & Refined, and Bold & Minimal. The user said Bold & Minimal was the closest of those three, **but preferred the first refined concept over all three**. The current instruction is to retain the first refined dragon and borrow only a cleaner, sharper, more minimal treatment. Do not replace or substantially redesign the original concept.
+
+This is a record of the user's feedback and current refinement direction, not final logo approval. The user requires a proposal and explicit go-ahead before each further logo generation.
