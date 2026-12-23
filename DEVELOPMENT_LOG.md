@@ -1073,3 +1073,17 @@ The comparison image is exploratory. Its exact geometry, colours, metallic effec
 ## 17.3 Next design work
 
 Refine the dragon's silhouette and proportions; reduce unnecessary detail; test the standalone symbol at small sizes and in monochrome; explore appropriate wordmark lockups; and only then prepare production-ready vector artwork. Keep the brand palette unresolved until separately decided.
+
+
+---
+
+# 18. User feedback on first refined dragon-sigil iteration — 24 December 2026
+
+The user reviewed the first refined dragon-sigil concept and responded: **“i like it.”**
+
+- **Recorded status:** Positive user approval of this iteration as the current preferred visual direction.
+- **Not implied:** This does not mean the final production logo, wordmark, palette, complete identity system, or vector artwork has been approved.
+- **Next step:** Continue refining from the liked concept and preserve its overall shape and character. Then validate the standalone symbol in monochrome and at app-icon sizes.
+- **Generation control:** The user explicitly asked to be told before any logo generation. Before each further generation, describe the proposed changes and wait for the user's go-ahead. Do not generate another iteration merely because refinement is the next design step.
+
+Repository note: This entry records the decision and next-step constraints; it does not claim that production artwork or application implementation exists.
