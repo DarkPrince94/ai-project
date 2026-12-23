@@ -1022,3 +1022,30 @@ Next design step: apply both candidates to the same representative be.eaze.ness 
 
 
 ---
+
+
+---
+
+# 16. iOS and Android release requirement — 24 December 2026
+
+## 16.1 User-approved requirement
+
+The user explicitly requires be.eaze.ness to be published on **both the Apple App Store (iOS) and Google Play Store (Android)**. This is a standing product and engineering constraint, not an optional future enhancement.
+
+## 16.2 Consequences for project decisions
+
+- Evaluate the technology stack and architecture for both platforms before approval; do not assume a web-only implementation or defer mobile compatibility to a later port.
+- Design for touch interaction, supported screen sizes, safe areas, accessibility, localisation (including right-to-left languages where supported), and platform-specific behaviour.
+- Plan least-privilege permissions and platform integrations for capabilities such as camera, microphone, photos/files, notifications, and background work only when justified by approved features.
+- Treat privacy, security, account/data lifecycle, performance, reliability, and poor-network handling as requirements throughout development.
+- Check current Apple App Store Review Guidelines, Google Play policies, SDK/toolchain requirements, declarations, and release processes at the relevant milestones; requirements can change.
+- Test actual iOS and Android builds on representative devices/emulators, including install/update, core workflows, denied permissions, network interruption/recovery, and release-build stability.
+- Prepare the required store assets, listings, privacy disclosures, declarations, support details, and review access.
+
+## 16.3 Status and limits
+
+**Approved requirement; not implemented or verified.** No framework, language, backend, minimum OS versions, supported device matrix, or release date is selected by this decision. These remain open and must be assessed against both ecosystems before the technical stack is approved. Internal preparation and testing can reduce rejection risk but cannot guarantee App Store or Google Play approval; final acceptance is determined by each store's review process.
+
+## 16.4 Verification rule
+
+When implementation begins, record the exact framework/toolchain and OS versions, current policy documents reviewed, supported-device matrix, test results, build identifiers, privacy/store declarations, and outstanding review risks. Never label the app store-compliant or ready for submission without evidence from the relevant checks.
